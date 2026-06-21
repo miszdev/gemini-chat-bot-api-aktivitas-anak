@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Teman Aktivitas Anak</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Teman Aktivitas Anak</h1>
+      <div id="starter-chips">
+        <button
+          type="button"
+          class="chip"
+          data-prompt="Anak saya 4 tahun, di rumah, bahan seadanya. Ide aktivitas kreatif apa?"
+        >
+          🎨 Kreatif
+        </button>
+        <button
+          type="button"
+          class="chip"
+          data-prompt="Aktivitas fisik outdoor untuk anak 7 tahun"
+        >
+          🏃 Fisik
+        </button>
+        <button
+          type="button"
+          class="chip"
+          data-prompt="Permainan tradisional Indonesia untuk anak usia 6 tahun"
+        >
+          🎭 Tradisional
+        </button>
+        <button
+          type="button"
+          class="chip"
+          data-prompt="Aktivitas edukatif sederhana untuk balita 3 tahun"
+        >
+          📚 Edukatif
+        </button>
+      </div>
+      <div id="chat-box" class="chat-box"></div>
+      <form id="chat-form">
+        <input
+          type="text"
+          id="user-input"
+          placeholder="Cari ide aktivitas untuk si kecil?"
+          autocomplete="off"
+          required
+        />
+        <button type="submit">Send</button>
+      </form>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
